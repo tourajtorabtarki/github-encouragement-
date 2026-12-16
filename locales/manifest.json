@@ -1,0 +1,22 @@
+{
+  "packs": [
+    {
+      "code": "fa",
+      "file": "fa.json",
+      "name": "فارسی",
+      "dir": "rtl"
+    },
+    {
+      "code": "en",
+      "file": "en.json",
+      "name": "English",
+      "dir": "ltr"
+    }
+  ],
+  "policy": {
+    "demandDriven": "New language built when requested: tell us your language.",
+    "wholeAppSwitch": "Whole app switches incl. RTL/LTR; progress preserved.",
+    "safetyStrings": "Stay English until second-person review (safetyReviewed).",
+    "fallback": "Missing/blank keys fall back to English, never blank screen."
+  }
+}

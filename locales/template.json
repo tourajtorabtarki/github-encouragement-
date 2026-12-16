@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "code": "xx",
+    "name": "Your language",
+    "dir": "ltr",
+    "reviewed": false,
+    "safetyReviewed": false
+  },
+  "missions": [
+    {
+      "badge": "",
+      "body": "",
+      "cheer": "",
+      "icon": "🌱",
+      "id": "first-repo",
+      "steps": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "title": ""
+    },
+    {
+      "badge": "",
+      "body": "",
+      "cheer": "",
+      "icon": "🪧",
+      "id": "readme",
+      "steps": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "title": ""
+    },
+    {
+      "badge": "",
+      "body": "",
+      "cheer": "",
+      "icon": "🧱",
+      "id": "first-commit",
+      "steps": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "title": ""
+    },
+    {
+      "badge": "",
+      "body": "",
+      "cheer": "",
+      "icon": "🧭",
+      "id": "public-private",
+      "steps": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "title": ""
+    },
+    {
+      "badge": "",
+      "body": "",
+      "cheer": "",
+      "icon": "💬",
+      "id": "first-issue",
+      "steps": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "title": ""
+    },
+    {
+      "badge": "",
+      "body": "",
+      "cheer": "",
+      "icon": "🌍",
+      "id": "language-pack",
+      "steps": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "title": ""
+    },
+    {
+      "badge": "",
+      "body": "",
+      "cheer": "",
+      "icon": "⭐",
+      "id": "earned-star",
+      "steps": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "title": ""
+    },
+    {
+      "badge": "",
+      "body": "",
+      "cheer": "",
+      "icon": "🤝",
+      "id": "help-beginner",
+      "steps": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "title": ""
+    }
+  ],
+  "safety": {
+    "public": "",
+    "reviewNote": "",
+    "secrets": ""
+  },
+  "ui": {
+    "allDone": "",
+    "badgeEarned": "",
+    "badgeLocked": "",
+    "celebrateTitle": "",
+    "copied": "",
+    "copyShare": "",
+    "dlEn": "",
+    "dlFa": "",
+    "dlTemplate": "",
+    "exportPack": "",
+    "exportProgress": "",
+    "footer": "",
+    "honestBody": "",
+    "honestTitle": "",
+    "importPack": "",
+    "importProgress": "",
+    "intro": "",
+    "keepGoing": "",
+    "langBody": "",
+    "langTitle": "",
+    "markDone": "",
+    "missionsDone": "",
+    "of": "",
+    "packBad": "",
+    "packMissing": "",
+    "packOk": "",
+    "progress": "",
+    "reset": "",
+    "shareText": "",
+    "shareTitle": "",
+    "steps": "",
+    "subtitle": "",
+    "title": "",
+    "undo": ""
+  }
+}
